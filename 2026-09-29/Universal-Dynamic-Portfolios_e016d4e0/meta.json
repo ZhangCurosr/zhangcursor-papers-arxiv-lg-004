@@ -4,5 +4,10 @@
  "title": "Universal-Dynamic-Portfolios",
  "token": "sk-QyQNBxyAI...",
  "created_at": "2026-09-29 19:09:17",
- "result_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-09-29/7824744f-c578-4eed-b860-604c1a92ad82.zip"
+ "result_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-09-29/7824744f-c578-4eed-b860-604c1a92ad82.zip",
+ "summarized": {
+  "model": "agnes-2.5-flash",
+  "at": "2026-12-13 03:32:10",
+  "chunks": 4
+ }
 }
